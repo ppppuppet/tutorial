@@ -1,0 +1,176 @@
+/* ===================== 全局样式重置 ===================== */
+* {
+    /* 统一盒模型，避免padding/border影响宽高计算 */
+    box-sizing: border-box;
+    /* 清除默认边距，统一页面样式 */
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: sans-serif;
+    background-color: #f2f2f2;
+    /* 修复文字颜色覆盖问题：主体文字用深灰色，避免和白色背景冲突 */
+    color: #333;
+}
+
+/* ===================== 基础布局容器 ===================== */
+/* 内容容器样式（修复冗余嵌套） */
+.content-container {
+    width: 100%;
+}
+
+.content {
+    width: 100%;
+}
+
+/* 固定宽度的页面容器：限制页面整体宽度，居中显示 */
+.container {
+    width: 1500px; /* 固定宽度（可根据需求调整，比如1400px） */
+    max-width: 1200px; /* 最大宽度限制，优先级更高 */
+    margin: 0 auto; /* 水平居中 */
+}
+
+/* ===================== 导航栏样式 ===================== */
+/* 桌面端导航栏 */
+nav {
+    width: 100%;
+    background: #202c45;
+    padding: 0 50px;
+    /* 清除浮动影响，替代多个clear:both的div */
+    overflow: hidden;
+}
+
+/* 品牌logo */
+nav h1.brand {
+    float: left;
+    padding: 20px 20px;
+}
+
+nav h1.brand a {
+    color: #fff;
+    text-decoration: none;
+}
+
+/* 导航菜单 */
+nav ul {
+    float: right;
+}
+
+nav ul li {
+    list-style: none;
+    display: inline-block;
+    padding: 20px 30px;
+    transition: background-color 0.5s ease;
+}
+
+nav ul li a {
+    color: #fff;
+    font-size: 30px;
+    text-decoration: none;
+}
+
+/* 菜单hover效果 */
+nav ul li:hover {
+    background: #f2184f;
+}
+
+/* 移动端响应式导航栏（默认隐藏） */
+.responsive-bar {
+    width: 100%;
+    background: #202c45;
+    padding: 10px 30px;
+    overflow: hidden;
+    /* 默认隐藏，仅在移动端显示 */
+    display: none;
+}
+
+.responsive-bar h3 {
+    float: left;
+    padding: 3px 0;
+    color: #fff;
+}
+
+.responsive-bar h3 a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.responsive-bar h4.menu {
+    float: right;
+    margin: 0;
+    padding: 5px 10px;
+    color: #fff;
+    background: #f2184f;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+/* ===================== 响应式媒体查询 ===================== */
+/* 导航栏移动端适配（900px断点） */
+@media (max-width: 900px) {
+    /* 隐藏桌面端导航 */
+    nav {
+        display: none;
+        padding: 0;
+    }
+
+    /* 显示移动端导航 */
+    .responsive-bar {
+        display: block;
+    }
+
+    /* 移动端导航内部布局调整 */
+    nav h1.brand {
+        display: none;
+        float: none;
+    }
+
+    nav ul {
+        float: none;
+    }
+
+    nav ul li {
+        display: block;
+        text-align: center;
+        background: #141e33;
+        padding: 15px 20px;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+}
+
+/* ===================== 页脚样式 ===================== */
+.footer {
+    background-color: #333333;
+    color: #ffffff;
+    padding: 20px 30px;
+    font-size: 14px;
+    line-height: 1.6;
+    /* 确保页脚在内容下方 */
+    clear: both;
+}
+
+/* 页脚链接 */
+.footer-links {
+    margin-bottom: 15px;
+}
+
+.footer-links a {
+    color: #ffffff;
+    text-decoration: none;
+    margin-right: 20px;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
+
+/* 引用说明 */
+.footer-citation {
+    margin-bottom: 15px;
+}
+
+/* 版权信息 */
+.footer-copyright {
+    text-align: center;
+}
