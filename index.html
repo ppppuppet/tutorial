@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>tutorial</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+    <!-- 导航栏区域 -->
+    <nav>
+        <!-- 品牌logo -->
+        <h1 class="brand"><a href="#">GDPU</a></h1>
+        <!-- 导航菜单 -->
+        <ul>
+            <li><a href="https://ppppuppet.github.io/home/">Home</a></li>
+            <li><a href="https://ppppuppet.github.io/serve-one/">serve one</a></li>
+            <li><a href="https://ppppuppet.github.io/serve-two/">Serve two</a></li>
+            <li><a href="https://ppppuppet.github.io/tutorial/">tutorial</a></li>
+        </ul>
+    </nav>
+
+    <!-- 移动端响应式导航栏 -->
+    <div class="responsive-bar">
+        <h3 class="brand"><a href="#">GDPU</a></h3>
+        <h4 class="menu">Menu</h4>
+    </div>
+
+    <!-- 页脚区域 -->
+    <footer class="footer">
+        <!-- 页脚导航链接 -->
+        <div class="footer-links">
+            <a href="#">Github</a>
+            <a href="#">Paper</a>
+            <a href="#">Contact Us</a>
+        </div>
+        <!-- 引用说明 -->
+        <p class="footer-citation">
+            If you found useful, please consider citing our paper:<br>
+        </p>
+        <!-- 版权信息 -->
+        <p class="footer-copyright">
+            Copyright © 2023 CSU Bioinformatics Group. All rights reserved.
+        </p>
+    </footer>
+    
+    <!-- 引入jQuery库 -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script type="text/javascript">
+        // 页面加载完成后执行
+        $(document).ready(function(){
+            // 移动端菜单点击事件：切换导航栏显示/隐藏
+            $(".menu").click(function(){
+                $("nav").slideToggle(500); // 500ms动画时长
+            });
+        });
+    </script>    
+</body>
+</html>
